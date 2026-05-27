@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pepidee by chin | Premium Pepidee</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Comfortaa, Quicksand, and Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            300: '#fda4af',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            roseGold: '#e5a9a9',
+                            gold: '#dfb76c',
+                            marble: '#fbf7f5',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Quicksand', 'sans-serif'],
+                        cute: ['Comfortaa', 'cursive'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #fcf6f5;
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #dfb76c 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #b8860b 100%);
+        }
+        .bg-pink-gradient {
+            background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 50%, #fecdd3 100%);
+        }
+        .bg-glass {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 182, 193, 0.3);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #ffe4e6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #fda4af;
+            border-radius: 999px;
+        }
+        /* Soft sparkle animation */
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); opacity: 0.8; }
+            50% { transform: translateY(-10px) rotate(5deg); opacity: 1; }
+            100% { transform: translateY(0px) rotate(0deg); opacity: 0.8; }
+        }
+        .floating-sparkle {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-brand-200 via-rose-100 to-brand-200 py-2 px-4 text-center text-xs md:text-sm font-semibold text-rose-700 tracking-wide shadow-sm flex items-center justify-center gap-2">
+        <span>✨ Ships Internationally • Lalamove Same-day Delivery for Antipolo, Rizal & Metro Manila 💖</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-40 bg-glass shadow-sm py-4 px-6 md:px-12 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-2">
+            <div class="relative w-9 h-9 bg-brand-200 rounded-full flex items-center justify-center shadow-inner">
+                <span class="text-xl">🌸</span>
+            </div>
+            <div class="flex flex-col">
+                <span class="font-cute font-bold text-lg md:text-xl text-brand-500 tracking-tight leading-none">pepidee</span>
+                <span class="text-xs text-brand-400 font-semibold tracking-widest uppercase leading-none mt-1">by chin</span>
+            </div>
+        </a>
+        
+        <div class="hidden md:flex items-center gap-8 font-medium text-rose-700">
+            <a href="#shop" class="hover:text-brand-500 transition-colors">Shop</a>
+            <a href="#how-to-use" class="hover:text-brand-500 transition-colors">How to Reconstitute</a>
+            <a href="#syringe" class="hover:text-brand-500 transition-colors">Syringe Guide</a>
+            <a href="#diet" class="hover:text-brand-500 transition-colors">Diet Guide</a>
+            <a href="#shelf-life" class="hover:text-brand-500 transition-colors">Shelf Life</a>
+        </div>
+
+        <a href="#order" class="bg-gradient-to-r from-brand-300 to-brand-400 text-white font-bold py-2 px-5 rounded-full shadow-md hover:shadow-lg hover:scale-105 transition-all text-sm flex items-center gap-2">
+            <i class="fab fa-whatsapp"></i> Order Now
+        </a>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="relative overflow-hidden bg-gradient-to-b from-brand-100 via-brand-50 to-[#fcf6f5] pt-12 pb-20 px-6 md:px-12 lg:px-24">
+        <!-- Abstract pink-gold marble backgrounds -->
+        <div class="absolute -top-12 -right-12 w-64 h-64 bg-brand-200 rounded-full opacity-30 blur-3xl"></div>
+        <div class="absolute -bottom-12 -left-12 w-80 h-80 bg-rose-200 rounded-full opacity-40 blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Left side content -->
+            <div class="space-y-6 text-center lg:text-left z-10">
+                <span class="inline-flex items-center gap-1.5 bg-rose-100 text-brand-500 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-400 animate-ping"></span> 100% Sterile & Premium
+                </span>
+                <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl text-slate-800 font-extrabold leading-tight">
+                    Pure Elegance, <br>
+                    <span class="text-brand-400 font-cute font-semibold">Glow</span> From Within
+                </h1>
+                <p class="text-rose-900/80 text-base md:text-lg font-medium max-w-lg mx-auto lg:mx-0 leading-relaxed">
+                    Premium Pepidee curated with precision. Discover a cute, structured, and simple approach to your health and wellness journey. Locally handled with gold-standard care in Antipolo, Rizal.
+                </p>
+                
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#shop" class="bg-gradient-to-r from-brand-400 via-rose-400 to-brand-500 text-white font-bold px-8 py-3.5 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all flex items-center gap-2">
+                        🛍️ Explore Shop
+                    </a>
+                    <a href="#how-to-use" class="bg-white border-2 border-brand-200 text-brand-500 font-bold px-8 py-3.5 rounded-full hover:bg-brand-50 hover:border-brand-300 transition-all flex items-center gap-2">
+                        📖 Reconstitution Guide
+                    </a>
+                </div>
+
+                <!-- Trusted Badges -->
+                <div class="pt-6 border-t border-rose-100 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                    <div class="text-center lg:text-left">
+                        <p class="text-2xl font-bold text-brand-500">100%</p>
+                        <p class="text-xs text-slate-500 font-medium">Sterile Vials</p>
+                    </div>
+                    <div class="text-center lg:text-left">
+                        <p class="text-2xl font-bold text-brand-500">Fast</p>
+                        <p class="text-xs text-slate-500 font-medium">Lalamove & J&T</p>
+                    </div>
+                    <div class="text-center lg:text-left">
+                        <p class="text-2xl font-bold text-brand-500">Global</p>
+                        <p class="text-xs text-slate-500 font-medium">International Shipping</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right side illustration (Dynamic Cute Render of the Pink Peptide Vial) -->
+            <div class="relative flex justify-center items-center z-10">
+                <div class="absolute inset-0 bg-gradient-to-tr from-brand-200 to-pink-100 rounded-full filter blur-2xl opacity-40 scale-95"></div>
+                
+                <!-- Main Aesthetic Presentation Card -->
+                <div class="relative bg-white/70 p-6 md:p-8 rounded-3xl shadow-xl border border-white/50 w-full max-w-sm text-center transform hover:rotate-2 transition-transform duration-500">
+                    <!-- Elegant gold-rose circle badge -->
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-tr from-amber-300 to-yellow-500 rounded-full flex items-center justify-center text-white text-xs font-black rotate-12 shadow-lg">
+                        <span>SUPER CUTEY!</span>
+                    </div>
+
+                    <!-- SVG Peptide Vial -->
+                    <div class="w-full flex justify-center mb-6">
+                        <svg class="w-48 h-64 floating-sparkle drop-shadow-2xl" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Vial Cap Stopper (White and Crimp Top) -->
+                            <rect x="75" y="10" width="50" height="15" rx="5" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+                            <!-- Metal Collar (Gold/Bronze Metallic) -->
+                            <rect x="70" y="25" width="60" height="20" rx="3" fill="url(#goldGrad)" stroke="#b8860b" stroke-width="1.5"/>
+                            <line x1="70" y1="35" x2="130" y2="35" stroke="#996515" stroke-dasharray="2 2"/>
+                            <!-- Neck of Vial -->
+                            <rect x="80" y="45" width="40" height="20" fill="#f3f4f6" fill-opacity="0.8" stroke="#d1d5db" stroke-width="1.5"/>
+                            
+                            <!-- Glass Body -->
+                            <path d="M50 75C50 65 58 65 70 65H130C142 65 150 65 150 75V250C150 265 140 275 125 275H75C60 275 50 265 50 250V75Z" fill="url(#glassBg)" stroke="#e5e7eb" stroke-width="2"/>
+                            
+                            <!-- Liquid (Cute faint transparent pink) -->
+                            <path d="M52 140C52 140 70 135 100 135C130 135 148 140 148 140V248C148 258 140 268 125 268H75C60 268 52 258 52 248V140Z" fill="url(#liquidPink)" fill-opacity="0.75" />
+                            <path d="M52 140C70 130 130 130 148 140" stroke="#f43f5e" stroke-width="1.5" stroke-opacity="0.5"/>
+                            
+                            <!-- Cute Label Inside the Glass -->
+                            <rect x="56" y="90" width="88" height="110" rx="6" fill="#ffffff" stroke="#fbcfe8" stroke-width="2"/>
+                            <!-- Label Floral Icon -->
+                            <path d="M100 95C98 100 94 102 100 106C106 102 102 100 100 95Z" fill="#f43f5e"/>
+                            <path d="M96 101C92 101 90 98 94 104C98 102 96 101 96 101Z" fill="#f43f5e"/>
+                            <path d="M104 101C108 101 110 98 106 104C102 102 104 101 104 101Z" fill="#f43f5e"/>
+                            <!-- Label Brand Name (Stylized as Pepidee) -->
+                            <text x="100" y="118" font-family="Comfortaa" font-weight="bold" font-size="11" fill="#e11d48" text-anchor="middle">P3p!d3e</text>
+                            <rect x="68" y="125" width="64" height="1" fill="#ffe4e6"/>
+                            <!-- Subdetails on Label -->
+                            <text x="100" y="136" font-family="Quicksand" font-weight="bold" font-size="7" fill="#6b7280" text-anchor="middle">FOR INJECTION</text>
+                            
+                            <!-- Highlight Box (Dose) -->
+                            <rect x="66" y="145" width="68" height="15" rx="7.5" fill="#f1c0c0"/>
+                            <text x="100" y="155" font-family="Quicksand" font-weight="extrabold" font-size="8" fill="#ffffff" text-anchor="middle">15mg / 30mg</text>
+                            
+                            <text x="100" y="174" font-family="Quicksand" font-size="6.5" fill="#4b5563" text-anchor="middle">Single-Use Vial - Sterile</text>
+                            <text x="100" y="184" font-family="Quicksand" font-size="7" font-weight="bold" fill="#374151" text-anchor="middle">Rx Only</text>
+                            <text x="100" y="193" font-family="Comfortaa" font-size="5.5" font-weight="bold" fill="#f43f5e" text-anchor="middle">pepidee by chin</text>
+
+                            <!-- Glass Reflections -->
+                            <path d="M55 80C55 80 58 120 58 170" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+                            <path d="M145 80C145 80 142 120 142 220" stroke="#000" stroke-width="1.5" opacity="0.05"/>
+                            <rect x="53" y="240" width="94" height="20" rx="10" fill="url(#bottomShadow)" opacity="0.2"/>
+
+                            <!-- Definitions for Gradients -->
+                            <defs>
+                                <linearGradient id="goldGrad" x1="70" y1="25" x2="130" y2="45" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#dfb76c"/>
+                                    <stop offset="50%" stop-color="#f3e5ab"/>
+                                    <stop offset="100%" stop-color="#b8860b"/>
+                                </linearGradient>
+                                <linearGradient id="glassBg" x1="50" y1="65" x2="150" y2="275" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+                                    <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.2"/>
+                                </linearGradient>
+                                <linearGradient id="liquidPink" x1="52" y1="135" x2="148" y2="268" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#ffe4e6" stop-opacity="0.8"/>
+                                    <stop offset="60%" stop-color="#fbcfe8" stop-opacity="0.6"/>
+                                    <stop offset="100%" stop-color="#fda4af" stop-opacity="0.9"/>
+                                </linearGradient>
+                                <linearGradient id="bottomShadow" x1="53" y1="240" x2="53" y2="260" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+                                    <stop offset="100%" stop-color="#000000" stop-opacity="1"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <h3 class="font-cute font-bold text-lg text-rose-800">Your Premium Vial awaits</h3>
+                    <p class="text-xs text-rose-500 mt-1 font-semibold">Carefully designed for safety, efficacy, and pure aesthetics.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Shipping & Payments Rolling Marquee -->
+    <div class="bg-white border-y border-brand-100 py-4 overflow-hidden relative">
+        <div class="flex whitespace-nowrap gap-16 animate-[marquee_25s_linear_infinite] inline-flex font-semibold text-rose-600/80 text-sm">
+            <span>✨ GCASH & MAYA ACCEPTED •</span>
+            <span>📍 SHIPS FROM ANTIPOLO, RIZAL •</span>
+            <span>📦 LALAMOVE (SAME DAY) •</span>
+            <span>🚚 J&T EXPRESS & LBC EXPRESS •</span>
+            <span>✈️ WE SHIP INTERNATIONALLY •</span>
+            <span>✨ GCASH & MAYA ACCEPTED •</span>
+            <span>📍 SHIPS FROM ANTIPOLO, RIZAL •</span>
+            <span>📦 LALAMOVE (SAME DAY) •</span>
+            <span>🚚 J&T EXPRESS & LBC EXPRESS •</span>
+            <span>✈️ WE SHIP INTERNATIONALLY •</span>
+        </div>
+        <style>
+            @keyframes marquee {
+                0% { transform: translateX(0%); }
+                100% { transform: translateX(-50%); }
+            }
+            .animate-marquee {
+                animation: marquee 25s linear infinite;
+            }
+        </style>
+    </div>
+
+    <!-- Shop Section -->
+    <section id="shop" class="py-20 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-400 bg-brand-50 px-3 py-1 rounded-full">Explore Our Products</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-extrabold text-slate-800">Choose Your Strength</h2>
+            <div class="w-16 h-1 bg-brand-200 mx-auto rounded-full"></div>
+            <p class="text-slate-500 text-sm md:text-base max-w-md mx-auto">Select from our perfectly formulated vials of high-purity sterile Pepidee.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 max-w-4xl mx-auto">
+            
+            <!-- Product 1: 15mg -->
+            <div class="group relative bg-white rounded-3xl p-6 shadow-md hover:shadow-xl transition-all border border-brand-100 flex flex-col justify-between overflow-hidden">
+                <div class="absolute -top-12 -right-12 w-32 h-32 bg-rose-100 rounded-full group-hover:scale-125 transition-all duration-500 opacity-60"></div>
+                
+                <div>
+                    <!-- Visual representation of the vial -->
+                    <div class="w-full flex justify-center py-6">
+                        <div class="relative w-36 h-48 bg-pink-gradient rounded-2xl flex items-center justify-center shadow-inner group-hover:scale-105 transition-transform duration-300">
+                            <!-- Visual Badge -->
+                            <div class="absolute top-2 left-2 bg-rose-400 text-white font-extrabold text-[10px] px-2 py-0.5 rounded-full shadow">
+                                POPULAR
+                            </div>
+                            <!-- Mini Vial Graphic -->
+                            <div class="w-20 h-28 bg-white/90 rounded-xl border border-rose-200 flex flex-col items-center justify-center p-2 shadow-md">
+                                <span class="text-2xl">🧪</span>
+                                <span class="font-bold text-xs text-brand-500 mt-1">15 mg</span>
+                                <span class="text-[8px] text-gray-400 font-bold uppercase mt-1">Pepidee</span>
+                                <span class="text-[7px] text-rose-400 font-semibold mt-2">pepidee</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-center md:text-left">
+                        <div class="flex items-center justify-center md:justify-start gap-2 mb-1">
+                            <h3 class="font-cute font-bold text-xl text-slate-800">Pepidee 15mg</h3>
+                        </div>
+                        <p class="text-slate-500 text-xs leading-relaxed mb-4">
+                            Excellent baseline for metabolic optimization. Ideal for standard weekly courses, processed with zero compromise on sterile conditions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-rose-50 flex items-center justify-between gap-4 mt-4">
+                    <div>
+                        <span class="text-xs font-bold text-slate-400 block">PRICE</span>
+                        <span class="text-2xl font-black text-slate-800">₱1,699</span>
+                    </div>
+                    <button onclick="addToCart('Pepidee 15mg', 1699)" class="bg-brand-400 hover:bg-brand-500 text-white font-bold px-6 py-2.5 rounded-full text-sm transition-all shadow-md flex items-center gap-1">
+                        <i class="fa fa-shopping-cart"></i> Add
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 2: 30mg -->
+            <div class="group relative bg-white rounded-3xl p-6 shadow-md hover:shadow-xl transition-all border border-brand-100 flex flex-col justify-between overflow-hidden">
+                <div class="absolute -top-12 -right-12 w-32 h-32 bg-amber-100 rounded-full group-hover:scale-125 transition-all duration-500 opacity-60"></div>
+                
+                <div>
+                    <!-- Visual representation of the vial -->
+                    <div class="w-full flex justify-center py-6">
+                        <div class="relative w-36 h-48 bg-gradient-to-tr from-rose-100 to-amber-100 rounded-2xl flex items-center justify-center shadow-inner group-hover:scale-105 transition-transform duration-300">
+                            <!-- Visual Badge -->
+                            <div class="absolute top-2 left-2 bg-amber-500 text-white font-extrabold text-[10px] px-2 py-0.5 rounded-full shadow">
+                                BEST VALUE
+                            </div>
+                            <!-- Mini Vial Graphic -->
+                            <div class="w-20 h-28 bg-white/90 rounded-xl border border-amber-200 flex flex-col items-center justify-center p-2 shadow-md">
+                                <span class="text-2xl">🧬</span>
+                                <span class="font-bold text-xs text-amber-600 mt-1">30 mg</span>
+                                <span class="text-[8px] text-gray-400 font-bold uppercase mt-1">Pepidee</span>
+                                <span class="text-[7px] text-amber-500 font-semibold mt-2">pepidee</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-center md:text-left">
+                        <div class="flex items-center justify-center md:justify-start gap-2 mb-1">
+                            <h3 class="font-cute font-bold text-xl text-slate-800">Pepidee 30mg</h3>
+                        </div>
+                        <p class="text-slate-500 text-xs leading-relaxed mb-4">
+                            High-strength concentration for sustained regimens. Delivers maximum value per microgram for longer term research courses.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-rose-50 flex items-center justify-between gap-4 mt-4">
+                    <div>
+                        <span class="text-xs font-bold text-slate-400 block">PRICE</span>
+                        <span class="text-2xl font-black text-slate-800">₱2,299</span>
+                    </div>
+                    <button onclick="addToCart('Pepidee 30mg', 2299)" class="bg-brand-400 hover:bg-brand-500 text-white font-bold px-6 py-2.5 rounded-full text-sm transition-all shadow-md flex items-center gap-1">
+                        <i class="fa fa-shopping-cart"></i> Add
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive Reconstitution & Syringe Simulator Section -->
+    <section id="how-to-use" class="py-20 bg-pink-50/50 border-y border-brand-100">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            
+            <div class="text-center space-y-4 mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-400 bg-brand-50 px-3 py-1 rounded-full">Interactive Guide</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-extrabold text-slate-800">How to Reconstitute & Measure</h2>
+                <div class="w-16 h-1 bg-brand-200 mx-auto rounded-full"></div>
+                <p class="text-slate-500 text-sm md:text-base max-w-xl mx-auto">
+                    Select your vial size and bacteriostatic water volume to calculate and visualize doses on a simulated syringe dynamically!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Column: Interactive Controls (lg:col-span-5) -->
+                <div class="lg:col-span-5 bg-white p-6 md:p-8 rounded-3xl shadow-md border border-brand-100 space-y-6">
+                    <h3 class="font-cute font-bold text-lg text-slate-800 flex items-center gap-2">
+                        <span>🧪</span> 1. Configuration Settings
+                    </h3>
+                    
+                    <!-- Step A: Choose Vial -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Vial Strength</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <button id="vial-15" onclick="setVial(15)" class="py-3 px-4 rounded-xl border-2 border-brand-300 bg-brand-50 text-brand-600 font-bold transition-all text-sm">
+                                15mg Pepidee
+                            </button>
+                            <button id="vial-30" onclick="setVial(30)" class="py-3 px-4 rounded-xl border-2 border-gray-100 hover:border-brand-200 text-slate-600 font-bold transition-all text-sm">
+                                30mg Pepidee
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step B: Enter Bac Water Amount -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Bacteriostatic Water Added</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <button id="water-1" onclick="setWater(1)" class="py-2.5 px-3 rounded-lg border-2 border-gray-100 text-slate-600 font-bold text-xs transition-all">
+                                1.0 mL (100u)
+                            </button>
+                            <button id="water-2" onclick="setWater(2)" class="py-2.5 px-3 rounded-lg border-2 border-brand-300 bg-brand-50 text-brand-600 font-bold text-xs transition-all">
+                                2.0 mL (200u)
+                            </button>
+                            <button id="water-3" onclick="setWater(3)" class="py-2.5 px-3 rounded-lg border-2 border-gray-100 text-slate-600 font-bold text-xs transition-all">
+                                3.0 mL (300u)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step C: Slide to Target Dose -->
+                    <div class="pt-2 border-t border-rose-50">
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Target Single Dose</label>
+                            <span id="target-dose-label" class="text-sm font-black text-brand-500 bg-brand-50 px-2.5 py-1 rounded-md">2.5 mg</span>
+                        </div>
+                        <input id="dose-slider" type="range" min="0.5" max="15" step="0.5" value="2.5" oninput="calculateDose()" class="w-full accent-brand-400 h-2 bg-brand-100 rounded-lg appearance-none cursor-pointer">
+                        <div class="flex justify-between text-[10px] text-slate-400 font-semibold mt-1">
+                            <span>0.5 mg</span>
+                            <span>Max Dose (Vial Dependent)</span>
+                        </div>
+                    </div>
+
+                    <!-- Step D: Results summary -->
+                    <div class="bg-gradient-to-br from-brand-100 to-rose-50 p-4 rounded-2xl border border-brand-200/50 space-y-3">
+                        <div class="flex justify-between text-xs font-semibold text-slate-700">
+                            <span>Vial Total Concentration:</span>
+                            <span id="res-concentration" class="font-bold text-slate-900">7.5 mg/mL</span>
+                        </div>
+                        <div class="flex justify-between text-xs font-semibold text-slate-700">
+                            <span>Your Selected Dose:</span>
+                            <span id="res-selected" class="font-bold text-brand-600">2.5 mg</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm font-extrabold text-slate-900 pt-2 border-t border-brand-200">
+                            <span>Draw Syringe To:</span>
+                            <span id="res-units" class="text-brand-500 font-cute text-lg">33.3 Units</span>
+                        </div>
+                    </div>
+
+                    <p class="text-[11px] text-slate-400 italic leading-relaxed">
+                        
+                    </p>
+                </div>
+
+                <!-- Right Column: Interactive Syringe Rendering (lg:col-span-7) -->
+                <div id="syringe" class="lg:col-span-7 bg-white p-6 md:p-8 rounded-3xl shadow-md border border-brand-100 flex flex-col items-center">
+                    <h3 class="font-cute font-bold text-lg text-slate-800 mb-6 flex items-center gap-2">
+                        <span>💉</span> 2. Interactive Syringe Diagram (U-100 / 1mL)
+                    </h3>
+                    
+                    <!-- Syringe SVG Representation -->
+                    <div class="relative w-full max-w-md flex flex-col items-center py-6">
+                        
+                        <!-- Syringe Frame SVG -->
+                        <svg class="w-full h-40" viewBox="0 0 600 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background Grid -->
+                            <rect x="10" y="5" width="580" height="110" rx="10" fill="#f8fafc" stroke="#f1f5f9" stroke-width="2"/>
+                            
+                            <!-- Needle (Left Side) -->
+                            <rect x="10" y="58" width="50" height="4" fill="#94a3b8"/>
+                            <path d="M10 58 L2 60 L10 62 Z" fill="#64748b"/>
+                            <!-- Needle Base -->
+                            <rect x="60" y="45" width="20" height="30" rx="3" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+                            
+                            <!-- Syringe Barrel Base -->
+                            <rect x="80" y="30" width="400" height="60" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="3" stroke-dasharray="none"/>
+                            
+                            <!-- Liquid Level Fill (Dynamic) -->
+                            <rect id="syringe-liquid-fill" x="80" y="32" width="133" height="56" fill="url(#liqGrad)" opacity="0.8"/>
+                            
+                            <!-- Plunger Gasket (Dark grey stopper) -->
+                            <rect id="syringe-gasket" x="213" y="32" width="12" height="56" fill="#475569" rx="1"/>
+                            <!-- Plunger Rod -->
+                            <rect id="syringe-rod" x="225" y="48" width="300" height="24" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+                            <!-- Thumb Rest -->
+                            <rect id="syringe-thumb" x="525" y="25" width="10" height="70" rx="2" fill="#cbd5e1"/>
+                            
+                            <!-- Measurement Marks (0 to 100 units) -->
+                            <!-- Every 10 units is a long line, every 5 medium, every 2 short -->
+                            <g id="unit-ticks">
+                                <!-- Generated Ticks (Using simple inline lines for clean SVG render) -->
+                                <!-- We map 80px start to 460px end (380px distance) -->
+                                <!-- Step 0 is 80, Step 100 is 460 -->
+                                <!-- JS will highlight current unit mark -->
+                                <line x1="80" y1="30" x2="80" y2="45" stroke="#334155" stroke-width="2"/>
+                                <text x="80" y="105" font-size="10" font-weight="bold" fill="#334155" text-anchor="middle">0u</text>
+
+                                <line x1="118" y1="30" x2="118" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="118" y="105" font-size="9" fill="#475569" text-anchor="middle">10</text>
+
+                                <line x1="156" y1="30" x2="156" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="156" y="105" font-size="9" fill="#475569" text-anchor="middle">20</text>
+
+                                <line x1="194" y1="30" x2="194" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="194" y="105" font-size="9" fill="#475569" text-anchor="middle">30</text>
+
+                                <line x1="232" y1="30" x2="232" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="232" y="105" font-size="9" fill="#475569" text-anchor="middle">40</text>
+
+                                <line x1="270" y1="30" x2="270" y2="45" stroke="#334155" stroke-width="2"/>
+                                <text x="270" y="105" font-size="10" font-weight="bold" fill="#334155" text-anchor="middle">50u</text>
+
+                                <line x1="308" y1="30" x2="308" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="308" y="105" font-size="9" fill="#475569" text-anchor="middle">60</text>
+
+                                <line x1="346" y1="30" x2="346" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="346" y="105" font-size="9" fill="#475569" text-anchor="middle">70</text>
+
+                                <line x1="384" y1="30" x2="384" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="384" y="105" font-size="9" fill="#475569" text-anchor="middle">80</text>
+
+                                <line x1="422" y1="30" x2="422" y2="40" stroke="#475569" stroke-width="1.5"/>
+                                <text x="422" y="105" font-size="9" fill="#475569" text-anchor="middle">90</text>
+
+                                <line x1="460" y1="30" x2="460" y2="45" stroke="#334155" stroke-width="2"/>
+                                <text x="460" y="105" font-size="10" font-weight="bold" fill="#334155" text-anchor="middle">100u</text>
+
+                                <!-- Minor Tick Subdivisions -->
+                                <line x1="99" y1="30" x2="99" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="137" y1="30" x2="137" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="175" y1="30" x2="175" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="213" y1="30" x2="213" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="251" y1="30" x2="251" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="289" y1="30" x2="289" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="327" y1="30" x2="327" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="365" y1="30" x2="365" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="403" y1="30" x2="403" y2="35" stroke="#64748b" stroke-width="1"/>
+                                <line x1="441" y1="30" x2="441" y2="35" stroke="#64748b" stroke-width="1"/>
+                            </g>
+
+                            <defs>
+                                <linearGradient id="liqGrad" x1="80" y1="32" x2="80" y2="88" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#fff1f2"/>
+                                    <stop offset="50%" stop-color="#fda4af" stop-opacity="0.6"/>
+                                    <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+
+                    </div>
+
+                    <!-- Highlighted Box of Current Fill -->
+                    <div class="mt-4 text-center">
+                        <p class="text-sm font-bold text-slate-700">
+                            At this setting, you pull the plunger to the <span id="syringe-val-text" class="text-brand-500 font-extrabold">33</span> unit mark.
+                        </p>
+                        <p class="text-xs text-slate-400 mt-1">This contains exactly <span id="syringe-vol-text" class="font-bold text-slate-600">0.33 mL</span> of sterile solution.</p>
+                    </div>
+
+                    <!-- Action/Reconstitution instruction bullet points -->
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 w-full text-xs text-slate-600">
+                        <div class="p-3 bg-rose-50 rounded-xl border border-brand-100/50">
+                            <span class="font-bold text-brand-600 block mb-1">Step 1: Sanitize</span>
+                            Clean the rubber vial stopper with 70% isopropyl alcohol prep pad.
+                        </div>
+                        <div class="p-3 bg-rose-50 rounded-xl border border-brand-100/50">
+                            <span class="font-bold text-brand-600 block mb-1">Step 2: Inject Water</span>
+                            Carefully push the selected amount of Bacteriostatic Water into the vial.
+                        </div>
+                        <div class="p-3 bg-rose-50 rounded-xl border border-brand-100/50">
+                            <span class="font-bold text-brand-600 block mb-1">Step 3: Dissolve Gently</span>
+                            Do NOT shake vigorously. Gently swirl the vial until the white lyophilized powder is completely crystal-clear.
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Comprehensive Dietary & Lifestyle Guides -->
+    <section id="diet" class="py-20 max-w-7xl mx-auto px-6 md:px-12">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-400 bg-brand-50 px-3 py-1 rounded-full">Nutrition & Lifestyle</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-extrabold text-slate-800">Caring for Your Body</h2>
+            <div class="w-16 h-1 bg-brand-200 mx-auto rounded-full"></div>
+            <p class="text-slate-500 text-sm md:text-base max-w-md mx-auto">Maximize your Pepidee journey with optimized guidelines on what to embrace and what to avoid.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+            
+            <!-- What to Eat Column -->
+            <div class="bg-emerald-50/50 rounded-3xl p-6 md:p-8 border border-emerald-100 space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-xl text-emerald-600 shadow-sm">
+                        🌸
+                    </div>
+                    <div>
+                        <h3 class="font-cute font-bold text-lg text-emerald-900">Foods to Focus On</h3>
+                        <p class="text-xs text-emerald-700/80">Support your muscle tissue and comfort digestion</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white p-4 rounded-2xl border border-emerald-50 shadow-sm flex items-start gap-3">
+                        <span class="text-lg">🍗</span>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800">Lean Protein First</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed mt-0.5">Prioritize skinless chicken, egg whites, fish, tofu, and lean beef. Protein preserves lean skeletal mass during quick transitions.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-emerald-50 shadow-sm flex items-start gap-3">
+                        <span class="text-lg">💧</span>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800">Optimal Electrolytes</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed mt-0.5">Sip on electrolyte-infused water throughout the day. Dehydration causes fatigue, which is easily prevented with mineral fluids.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-emerald-50 shadow-sm flex items-start gap-3">
+                        <span class="text-lg">🥗</span>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800">Mild, High-Fiber Veggies</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed mt-0.5">Incorporate steamed broccoli, leafy greens, zucchini, and cucumbers. Fiber aids natural gut motility gently.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What to Avoid Column -->
+            <div class="bg-rose-50/50 rounded-3xl p-6 md:p-8 border border-brand-100 space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-xl text-brand-500 shadow-sm">
+                        🚫
+                    </div>
+                    <div>
+                        <h3 class="font-cute font-bold text-lg text-rose-900">Foods & Drinks to Limit</h3>
+                        <p class="text-xs text-brand-700/80">Prevent common digestive discomforts and nausea</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white p-4 rounded-2xl border border-brand-50 shadow-sm flex items-start gap-3">
+                        <span class="text-lg">🍟</span>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800">Fried & Deeply Greasy Dishes</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed mt-0.5">Pepidee slows down stomach clearance. Heavy lipids can remain in the stomach longer, often triggering reflux or mild nausea.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-brand-50 shadow-sm flex items-start gap-3">
+                        <span class="text-lg">🥤</span>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800">Ultra-Sugary & Carbonated Beverages</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed mt-0.5">Aerate and bloat your stomach less. High-fructose drinks trigger blood sugar spikes and drops that conflict with your peptide goals.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-brand-50 shadow-sm flex items-start gap-3">
+                        <span class="text-lg">🍺</span>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800">Excessive Alcohol</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed mt-0.5">Alcohol acts as a gastric irritant. It is recommended to minimize cocktails or beers to protect liver functions and avoid dehydration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Shelf Life Guide Section -->
+    <section id="shelf-life" class="py-20 bg-pink-100/30 border-t border-brand-100">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+            <h2 class="font-serif text-3xl font-extrabold text-slate-800">Peptide Shelf Life Guide</h2>
+            <div class="w-16 h-1 bg-brand-200 mx-auto rounded-full"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                <!-- Unreconstituted (Lyophilized Powder) -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-100 space-y-3">
+                    <span class="text-2xl">📦</span>
+                    <h3 class="font-bold text-slate-800">Before Reconstitution</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">
+                        The raw lyophilized powder is highly stable.
+                    </p>
+                    <ul class="text-xs text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                        <li><strong class="text-slate-800">Room Temp:</strong> Up to 3-6 months away from direct heat and light.</li>
+                        <li><strong class="text-slate-800">Standard Fridge:</strong> Stable for up to 1-2 years.</li>
+                        <li><strong class="text-slate-800">Deep Freezer:</strong> Stable up to 3+ years.</li>
+                    </ul>
+                </div>
+
+                <!-- Reconstituted Liquid -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-100 space-y-3">
+                    <span class="text-2xl">🧊</span>
+                    <h3 class="font-bold text-slate-800">After Mixing with Bac Water</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">
+                        Peptide chains degrade quickly in liquid solution.
+                    </p>
+                    <ul class="text-xs text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                        <li><strong class="text-slate-800">Must Be Refrigerated:</strong> Strictly keep at 2°C to 8°C.</li>
+                        <li><strong class="text-slate-800">Optimal Potency:</strong> Best used within 28-30 days.</li>
+                        <li><strong class="text-slate-800">Do NOT Freeze Liquid:</strong> Freezing damages and shears peptide chains.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <p class="text-xs text-slate-400 italic">
+                💡 Tip: Never leave reconstituted vials sitting out in the warmth or vehicle trunks! Keep it cool for best efficiency.
+            </p>
+        </div>
+    </section>
+
+    <!-- Shopping Cart and Direct WhatsApp Order Generator -->
+    <section id="order" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-gradient-to-br from-brand-100 via-rose-50 to-amber-50 p-6 md:p-10 rounded-3xl border border-brand-200 shadow-xl space-y-8">
+                
+                <div class="text-center space-y-2">
+                    <span class="text-3xl">🌸</span>
+                    <h2 class="font-cute font-bold text-2xl md:text-3xl text-slate-800">Fast Order Builder</h2>
+                    <p class="text-xs md:text-sm text-slate-500">Configure your order details. It will formulate a cute WhatsApp text message template automatically!</p>
+                </div>
+
+                <!-- Step 1: Selected Vials Basket -->
+                <div class="space-y-4">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-600 flex items-center gap-2">
+                        <span>1.</span> Your Selected Items
+                    </h3>
+                    
+                    <div class="bg-white rounded-2xl p-4 border border-brand-100 space-y-4">
+                        <!-- 15mg Row -->
+                        <div class="flex items-center justify-between gap-4 py-2 border-b border-rose-50">
+                            <div>
+                                <span class="font-cute font-bold text-slate-800 text-sm">Pepidee 15mg</span>
+                                <span class="text-xs text-brand-400 block">₱1,699 each</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <button onclick="changeQty('15mg', -1)" class="w-8 h-8 rounded-full bg-brand-100 text-brand-600 font-bold flex items-center justify-center hover:bg-brand-200 transition-colors">-</button>
+                                <span id="qty-15mg" class="font-bold text-slate-800 text-sm w-4 text-center">0</span>
+                                <button onclick="changeQty('15mg', 1)" class="w-8 h-8 rounded-full bg-brand-100 text-brand-600 font-bold flex items-center justify-center hover:bg-brand-200 transition-colors">+</button>
+                            </div>
+                        </div>
+
+                        <!-- 30mg Row -->
+                        <div class="flex items-center justify-between gap-4 py-2">
+                            <div>
+                                <span class="font-cute font-bold text-slate-800 text-sm">Pepidee 30mg</span>
+                                <span class="text-xs text-brand-400 block">₱2,299 each</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <button onclick="changeQty('30mg', -1)" class="w-8 h-8 rounded-full bg-brand-100 text-brand-600 font-bold flex items-center justify-center hover:bg-brand-200 transition-colors">-</button>
+                                <span id="qty-30mg" class="font-bold text-slate-800 text-sm w-4 text-center">0</span>
+                                <button onclick="changeQty('30mg', 1)" class="w-8 h-8 rounded-full bg-brand-100 text-brand-600 font-bold flex items-center justify-center hover:bg-brand-200 transition-colors">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Customer Delivery Form -->
+                <div class="space-y-4 pt-4 border-t border-brand-200">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-600 flex items-center gap-2">
+                        <span>2.</span> Delivery & Payment Info
+                    </h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Name -->
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 mb-1">Full Name</label>
+                            <input id="form-name" type="text" placeholder="Glow Client" class="w-full bg-white border border-brand-100 rounded-xl px-4 py-2.5 text-sm focus:outline-brand-300">
+                        </div>
+                        <!-- Address -->
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 mb-1">Complete Delivery Address</label>
+                            <input id="form-address" type="text" placeholder="Antipolo, Rizal, or International" class="w-full bg-white border border-brand-100 rounded-xl px-4 py-2.5 text-sm focus:outline-brand-300">
+                        </div>
+                        <!-- Logistics Option -->
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 mb-1">Preferred Carrier</label>
+                            <select id="form-carrier" class="w-full bg-white border border-brand-100 rounded-xl px-4 py-2.5 text-sm focus:outline-brand-300">
+                                <option value="Lalamove">Lalamove (Same-day within Rizal/Metro Manila)</option>
+                                <option value="J&T Express">J&T Express</option>
+                                <option value="LBC Express">LBC Express</option>
+                                <option value="International Express">International Courier</option>
+                            </select>
+                        </div>
+                        <!-- Payment Method -->
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 mb-1">Payment Channel</label>
+                            <select id="form-payment" class="w-full bg-white border border-brand-100 rounded-xl px-4 py-2.5 text-sm focus:outline-brand-300">
+                                <option value="GCash">GCash</option>
+                                <option value="Maya">Maya</option>
+                                <option value="International Bank Transfer">International Transfer / Card</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Calculation Summary and CTA button -->
+                <div class="pt-6 border-t border-brand-200 space-y-4">
+                    <div class="flex items-center justify-between text-slate-700">
+                        <span class="text-sm font-bold">Vial Item Subtotal:</span>
+                        <span id="order-subtotal" class="font-extrabold text-slate-900">₱0</span>
+                    </div>
+                    <p class="text-[10px] text-slate-400">
+                        *Delivery fee calculated individually depending on your location.
+                    </p>
+
+                    <button onclick="submitOrder()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 px-6 rounded-2xl shadow-lg transition-all flex items-center justify-center gap-2 text-base">
+                        <i class="fab fa-whatsapp text-lg"></i> Direct Order via WhatsApp
+                    </button>
+                    <p class="text-center text-[10px] text-slate-400 font-medium">
+                        Clicking generates a formatted WhatsApp message to +63 965 732 0311
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer class="bg-[#2a2323] text-[#fbf7f5]/80 py-16 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 items-start border-b border-stone-800 pb-12">
+            
+            <!-- Branding block -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl">🌸</span>
+                    <div class="flex flex-col">
+                        <span class="font-cute font-bold text-lg text-[#fff1f2] tracking-tight leading-none">pepidee</span>
+                        <span class="text-[9px] text-[#e5a9a9] font-semibold tracking-widest uppercase leading-none mt-1">by chin</span>
+                    </div>
+                </div>
+                <p class="text-xs leading-relaxed text-[#fbf7f5]/60">
+                    High-quality sterile Pepidee vials delivered with care. Based in Antipolo, Rizal.
+                </p>
+            </div>
+
+            <!-- Shop Coordinates & Links -->
+            <div class="space-y-3">
+                <h4 class="font-cute font-bold text-sm text-[#ffe4e6] uppercase tracking-wider">Coordinates</h4>
+                <p class="text-xs flex items-center gap-2"><span class="text-emerald-400">📍</span> Antipolo, Rizal, PH</p>
+                <p class="text-xs flex items-center gap-2"><span>💬</span> WhatsApp: +63 965 732 0311</p>
+                <p class="text-xs flex items-center gap-2"><span>📱</span> Threads: @pepidee.bychin</p>
+                <p class="text-xs flex items-center gap-2"><span>🎵</span> TikTok: @pepideechin</p>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="space-y-3">
+                <h4 class="font-cute font-bold text-sm text-[#ffe4e6] uppercase tracking-wider">Disclaimer</h4>
+                <p class="text-[10px] leading-relaxed text-[#fbf7f5]/40">
+                    Statements made regarding these products have not been evaluated by local or international FDAs. These compounds are distributed under highly specialized educational guidelines. Please consult medical advisors in all circumstances.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#fbf7f5]/40">
+            <p>© 2026 pepidee by chin. All Rights Reserved.</p>
+            <div class="flex gap-4">
+                <a href="https://threads.net" target="_blank" class="hover:text-pink-300"><i class="fab fa-threads text-base"></i></a>
+                <a href="https://tiktok.com" target="_blank" class="hover:text-pink-300"><i class="fab fa-tiktok text-base"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript logic -->
+    <script>
+        // Interactive calculator states
+        let selectedVial = 15; // 15mg or 30mg
+        let selectedWater = 2; // ml of water
+        
+        // Cart States
+        let cart = {
+            '15mg': 0,
+            '30mg': 0
+        };
+
+        function setVial(mg) {
+            selectedVial = mg;
+            
+            // Adjust buttons visually
+            const btn15 = document.getElementById('vial-15');
+            const btn30 = document.getElementById('vial-30');
+            const slider = document.getElementById('dose-slider');
+
+            if (mg === 15) {
+                btn15.className = "py-3 px-4 rounded-xl border-2 border-brand-300 bg-brand-50 text-brand-600 font-bold transition-all text-sm";
+                btn30.className = "py-3 px-4 rounded-xl border-2 border-gray-100 hover:border-brand-200 text-slate-600 font-bold transition-all text-sm";
+                
+                // Adjust slider limit
+                slider.max = 15;
+                if (parseFloat(slider.value) > 15) {
+                    slider.value = 2.5;
+                }
+            } else {
+                btn30.className = "py-3 px-4 rounded-xl border-2 border-brand-300 bg-brand-50 text-brand-600 font-bold transition-all text-sm";
+                btn15.className = "py-3 px-4 rounded-xl border-2 border-gray-100 hover:border-brand-200 text-slate-600 font-bold transition-all text-sm";
+                
+                // Adjust slider limit
+                slider.max = 30;
+            }
+            calculateDose();
+        }
+
+        function setWater(ml) {
+            selectedWater = ml;
+            
+            // Adjust buttons visually
+            const btn1 = document.getElementById('water-1');
+            const btn2 = document.getElementById('water-2');
+            const btn3 = document.getElementById('water-3');
+
+            const activeClass = "py-2.5 px-3 rounded-lg border-2 border-brand-300 bg-brand-50 text-brand-600 font-bold text-xs transition-all";
+            const inactiveClass = "py-2.5 px-3 rounded-lg border-2 border-gray-100 text-slate-600 font-bold text-xs transition-all";
+
+            btn1.className = (ml === 1) ? activeClass : inactiveClass;
+            btn2.className = (ml === 2) ? activeClass : inactiveClass;
+            btn3.className = (ml === 3) ? activeClass : inactiveClass;
+
+            calculateDose();
+        }
+
+        function calculateDose() {
+            const targetDose = parseFloat(document.getElementById('dose-slider').value);
+            
+            // Update labels
+            document.getElementById('target-dose-label').innerText = `${targetDose.toFixed(1)} mg`;
+            
+            // Formula calculations
+            // Total strength of liquid
+            const concentration = selectedVial / selectedWater; // mg/mL
+            document.getElementById('res-concentration').innerText = `${concentration.toFixed(1)} mg/mL`;
+            document.getElementById('res-selected').innerText = `${targetDose.toFixed(1)} mg`;
+            
+            // Calculate Units (100 units = 1mL)
+            // Units = (Target Dose / Total Vial mg) * Water mL * 100
+            let units = (targetDose / selectedVial) * selectedWater * 100;
+            if (units > 100) units = 100; // Limit visualization to full syringe cap
+            
+            document.getElementById('res-units').innerText = `${units.toFixed(1)} Units`;
+            
+            // Update Syringe Graphic representation
+            updateSyringe(units);
+        }
+
+        function updateSyringe(units) {
+            // Mapping units to pixels inside the SVG
+            // Total track start = 80px (0 units)
+            // Total track end = 460px (100 units)
+            // Width = 380px maximum
+            const pixelStart = 80;
+            const maxTrack = 380;
+            const fillWidth = (units / 100) * maxTrack;
+            const targetX = pixelStart + fillWidth;
+
+            // Liquid element stretch
+            const liquid = document.getElementById('syringe-liquid-fill');
+            liquid.setAttribute('width', fillWidth.toString());
+
+            // Gasket transition
+            const gasket = document.getElementById('syringe-gasket');
+            gasket.setAttribute('x', targetX.toString());
+
+            // Rod transition
+            const rod = document.getElementById('syringe-rod');
+            rod.setAttribute('x', (targetX + 12).toString());
+
+            // Thumb rest position
+            const thumb = document.getElementById('syringe-thumb');
+            thumb.setAttribute('x', (targetX + 312).toString());
+
+            // Update bottom syringe texts
+            document.getElementById('syringe-val-text').innerText = units.toFixed(0);
+            document.getElementById('syringe-vol-text').innerText = `${(units / 100).toFixed(2)} mL`;
+        }
+
+        // Cart Actions
+        function addToCart(product, price) {
+            if (product.includes('15mg')) {
+                cart['15mg'] += 1;
+            } else {
+                cart['30mg'] += 1;
+            }
+            updateCartUI();
+            
+            // Auto smooth scroll down to the order panel
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function changeQty(type, amount) {
+            cart[type] += amount;
+            if (cart[type] < 0) cart[type] = 0;
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            document.getElementById('qty-15mg').innerText = cart['15mg'];
+            document.getElementById('qty-30mg').innerText = cart['30mg'];
+
+            const subtotal = (cart['15mg'] * 1699) + (cart['30mg'] * 2299);
+            document.getElementById('order-subtotal').innerText = `₱${subtotal.toLocaleString()}`;
+        }
+
+        // WhatsApp trigger compilation
+        function submitOrder() {
+            const name = document.getElementById('form-name').value || "Glow Client";
+            const address = document.getElementById('form-address').value || "Antipolo, Rizal";
+            const carrier = document.getElementById('form-carrier').value;
+            const payment = document.getElementById('form-payment').value;
+            const subtotal = (cart['15mg'] * 1699) + (cart['30mg'] * 2299);
+
+            if (cart['15mg'] === 0 && cart['30mg'] === 0) {
+                // Inline custom alert modal since alerts are forbidden
+                const toast = document.createElement('div');
+                toast.className = "fixed bottom-5 right-5 bg-brand-500 text-white font-bold py-3 px-6 rounded-2xl shadow-xl z-50 transition-all transform scale-100";
+                toast.innerHTML = "🌸 Please add at least 1 item to your cart!";
+                document.body.appendChild(toast);
+                setTimeout(() => { toast.remove(); }, 3000);
+                return;
+            }
+
+            // Text message compilation with cute decorations
+            const msg = `🌸 *NEW ORDER FROM PEPIDEE BY CHIN* 🌸\n\n` +
+                        `👤 *Client Name:* ${name}\n` +
+                        `📍 *Address:* ${address}\n` +
+                        `🚚 *Preferred Carrier:* ${carrier}\n` +
+                        `💳 *Payment Method:* ${payment}\n\n` +
+                        `📦 *Order Details:*\n` +
+                        (cart['15mg'] > 0 ? `• Pepidee 15mg: ${cart['15mg']} vial(s) (₱${(cart['15mg']*1699).toLocaleString()})\n` : '') +
+                        (cart['30mg'] > 0 ? `• Pepidee 30mg: ${cart['30mg']} vial(s) (₱${(cart['30mg']*2299).toLocaleString()})\n` : '') +
+                        `\n💰 *Total Item Subtotal:* ₱${subtotal.toLocaleString()}\n\n` +
+                        `✨ _Thank you for choosing pepidee by chin! Please reply to confirm logistics rates._`;
+
+            // WhatsApp link encoding
+            const whatsappNumber = "639657320311";
+            const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(msg)}`;
+            
+            // Redirect smoothly
+            window.open(url, '_blank');
+        }
+
+        // Run default simulation triggers on screen load
+        window.onload = function() {
+            calculateDose();
+        }
+    </script>
+</body>
+</html>
